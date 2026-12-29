@@ -1,0 +1,17 @@
+# Archivos de compilacion
+build/
+*.elf
+*.map
+
+# Notas internas (no se publican)
+GUION_VIDEO.md
+PROMPT_SEGUIMIENTO.md
+ESTADO.md
+CLAUDE.md
+guion.txt
+PASOS*.txt
+animacion/
+.claude/
+
+Thumbs.db
+desktop.ini
